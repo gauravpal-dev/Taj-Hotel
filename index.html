@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head style="overflow: hidden;">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome To Taj Hotel</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/splide.min.css">
+</head>
+
+<body style="overflow-x: hidden;">
+    <!-- outer start -->
+    <div class="container-fluid p-0">
+        <!-- nav start -->
+        <div class="row position-relative g-0">
+
+            <div class="col-12 p-0">
+                <video autoplay muted loop class="w-100 vh-100 object-fit-cover">
+                    <source src="img/wshbtaj.mp4" type="video/mp4">
+                </video>
+            </div>
+            <nav class="navbar navbar-expand-sm navbar-dark position-absolute top-0 w-100 px-4" style="z-index:10;">
+
+                <a class="navbar-brand fw-bold fs-2 ms-4" href="#">
+                    <img src="img/taj-logo-mob-header.svg" height="70px" alt="">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mynav">
+
+                    <ul class="navbar-nav text-uppercase text-white" style="font-size: 17px;">
+                        <li class="nav-item px-3"><a class="nav-link active" href="#">Destinations</a></li>
+                        <li class="nav-item px-3"><a class="nav-link active" href="#">Hotels</a></li>
+                        <li class="nav-item px-3"><a class="nav-link active" href="#">Experiences</a></li>
+                        <li class="nav-item px-3"><a class="nav-link active" href="#">Offers</a></li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle active" href="#"
+                                data-bs-toggle="dropdown">Memberships</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item active" href="#">Gold</a></li>
+                                <li><a class="dropdown-item active" href="#">Silver</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown px-3">
+                            <a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown">More</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item px-3" href="#">About</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <!-- RIGHT SIDE -->
+                    <div class="d-flex align-items-center ms-auto gap-4">
+                        <a href="#exampleModalLabel" data-bs-toggle="modal" data-bs-target="#exampleModal"
+                            class="text-white text-decoration-none">LOGIN / JOIN</a>
+                        <a href="#" class="btn-color px-4 py-2 text-white text-decoration-none">BOOK A STAY</a>
+                    </div>
+
+                </div>
+            </nav>
+            <div class="search">
+                <i class="fa-brands fa-sistrix fs-2 mt-3 ms-3" style="color:white;"></i>
+            </div>
+        </div>
+        <!-- nav end -->
+
+        <!-- Modal start -->
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-fullscreen">
+                <div class="modal-content">
+                    <div class="modal-body">
+                        <div class="container-fluid">
+                            <div class="row">
+                                <div class="col-sm-12">
+                                    <img src="img/yellow.svg" width="60px" alt="">
+                                </div>
+                            </div>
+                            <div class="row mt-5">
+                                <div class="col-md-6" style="border-right: 1px solid;">
+                                    <div class="row">
+                                        <div class="col-sm-12">
+                                            <h3 class="fw-light text-center">NOT A MEMBER? JOIN NOW</h3>
+                                        </div>
+                                    </div>
+                                    <div class="row mt-2">
+                                        <div class="col-sm-4"></div>
+                                        <div class="col-sm-4">
+                                            <img src="img/modallogo.avif" height="40px" alt="">
+                                        </div>
+                                        <div class="col-sm-4"></div>
+                                    </div>
+                                    <div class="row mt-4">
+                                        <div class="col-sm-4"></div>
+                                        <div class="col-sm-4">
+                                            <p class="fw-light text-box" style="font-size: 18px;">MEMBER &nbsp;BENEFITS
+                                            </p>
+                                        </div>
+                                        <div class="col-sm-4"></div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-sm-2"></div>
+                                        <div class="col-sm-4">
+                                            <img src="img/img 1.jpg" width="200px" alt="">
+                                            <p class="fw-light">Exclusive Member Rates</p>
+                                        </div>
+                                        <div class="col-sm-4">
+                                            <img src="img/img 2.jpg" width="200px" alt="">
+                                            <p class="fw-light">Special Offers for Dining & <br>Spas</p>
+                                        </div>
+                                        <div class="col-sm-1"></div>
+                                    </div>
+                                    <div class="row mt-4">
+                                        <div class="col-sm-2"></div>
+                                        <div class="col-sm-4">
+                                            <img src="img/img 3.jpg" width="200px" alt="">
+                                            <p class="fw-light">Upto 8% NeuCoins</p>
+                                        </div>
+                                        <div class="col-sm-4">
+                                            <img src="img/img 4.jpg" width="200px" alt="">
+                                            <p class="fw-light">Earn & Redeem across Stays, Dining, Spas and more</p>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-sm-12">
+                                            <button class="btn-modal">JOIN NOW</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="row">
+                                        <div class="col-sm-12">
+                                            <h3 class="text-center fw-light">ALREADY A MEMBER? LOGIN</h3>
+                                            <div class="row">
+                                                <div class="col-sm-1"></div>
+                                                <div class="col-sm-10">
+                                                    <ul class="nav custom-tabs" id="pills-tab" role="tablist">
+                                                        <li class="nav-item">
+                                                            <button class="nav-link active" data-bs-toggle="pill"
+                                                                data-bs-target="#tab1">
+                                                                MOBILE NUMBER
+                                                            </button>
+                                                        </li>
+                                                        <li class="nav-item">
+                                                            <button class="nav-link" data-bs-toggle="pill"
+                                                                data-bs-target="#tab2">
+                                                                EMAIL ADDRESS
+                                                            </button>
+                                                        </li>
+                                                        <li class="nav-item">
+                                                            <button class="nav-link" data-bs-toggle="pill"
+                                                                data-bs-target="#tab3">
+                                                                MEMBERSHIP NUMBER
+                                                            </button>
+                                                        </li>
+                                                    </ul>
+
+                                                    <div class="tab-content mt-5">
+                                                        <div class="tab-pane fade show active" id="tab1">
+                                                            <div class="col-12">
+                                                                <div class="input-group border-bottom">
+
+                                                                    <span
+                                                                        class="input-group-text bg-transparent border-0">
+                                                                        <img src="img/glag.png" width="20"> &nbsp;+91
+                                                                    </span>
+
+                                                                    <input type="text"
+                                                                        placeholder="Enter Your Mobile Number"
+                                                                        class="form-control border-0 shadow-none"
+                                                                        required>
+
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="tab-pane fade" id="tab2">
+                                                            <div class="form-floating">
+                                                                <input type="email"
+                                                                    class="form-control border-0 border-bottom rounded-0 fs-2"
+                                                                    id="email" placeholder="Enter your email">
+                                                                <label for="email">Enter your email</label>
+                                                            </div>
+                                                        </div>
+                                                        <div class="tab-pane fade" id="tab3">
+                                                            <div
+                                                                class="d-flex align-items-center gap-3 border-bottom pb-2">
+
+                                                                <!-- Dropdown -->
+                                                                <select
+                                                                    class="form-select border-0 w-auto shadow-none mt-3">
+                                                                    <option selected>NeuPass</option>
+                                                                    <option>Epicure</option>
+                                                                    <option>The Chambers</option>
+                                                                </select>
+
+                                                                <!-- Input -->
+                                                                <input type="text"
+                                                                    class="form-control border-0 shadow-none mt-3"
+                                                                    placeholder="Enter your membership number">
+
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <label class="check-container">
+                                                        <input type="checkbox">
+                                                        <span class="checkmark"></span>By continuing you agree to our
+                                                        <a href="#">Terms of Use</a> and<a href="#">Privacy Policy</a>
+                                                    </label>
+
+                                                    <div class="row gap-3 mt-4 d-flex justify-content-center">
+                                                        <div class="col-sm-3"><img src="img/md1.svg" width="100%"
+                                                                height="110px" alt=""></div>
+                                                        <div class="col-sm-3"><img src="img/mod2.png" width="100%"
+                                                                height="40px" alt="" style="margin-top: 50px;"></div>
+                                                        <div class="col-sm-3"><img src="img/mod3.png" width="100%"
+                                                                alt="" style="margin-top:10px;"></div>
+                                                    </div>
+
+                                                    <button class="lastbtn">CONTINUE</button>
+                                                </div>
+                                                <div class="col-sm-1"></div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Modal end -->
+
+        <!-- message start -->
+        <div class="message">
+            <a href="#">
+                <i class="fa-regular fa-comment-dots"></i>
+            </a>
+        </div>
+        <!-- message end -->
+
+        <!-- Taj start -->
+        <div class="row g-0 pt-5">
+            <div class="col-sm-12 text-center">
+                <img src="img/yellow.svg" height="80" alt="">
+            </div>
+            <div class="col-sm-12">
+                <h1 class="text-center heading b-line mt-4">
+                    INDIA'S PRIDE, WORLD'S STRONGEST
+                </h1>
+                <div class="row g-0">
+                    <div class="col-sm-3"></div>
+                    <div class="col-sm-6">
+                        <p class="text-center mt-4" style="font-size: 20px;">
+                            Taj has yet again been recognised as World’s Strongest Hotel Brand and India’s Strongest
+                            Brand, across sectors, by Brand Finance 2025 Reports
+                        </p>
+                    </div>
+                    <div class="col-sm-3"></div>
+                </div>
+            </div>
+        </div>
+        <!-- Taj end -->
+
+        <!-- Golden image start-->
+        <div class="row mt-5 g-0">
+            <div class="col-sm-2"></div>
+            <div class="col-sm-8">
+                <img src="img/goldentemple.avif" width="100%" alt="">
+            </div>
+            <div class="col-sm-2"></div>
+        </div>
+        <!-- Golden image end -->
+
+        <!-- latest offer start -->
+        <div class="row m-tp g-0">
+            <div class="col-sm-1"></div>
+            <div class="col-sm-5">
+                <h1 class="text-center heading b-line2">
+                    LATEST OFFERS
+                </h1>
+            </div>
+            <div class="col-sm-5">
+                <p style="font-size: 20px; color: #45443f;">
+                    Dive into cool adventures at our and picture-perfect destinations with Taj Hotels.
+                </p>
+            </div>
+            <div class="col-sm-1"></div>
+        </div>
+        <!-- latest offer end -->
+
+        <!-- gallery start -->
+        <div class="row g-0 py-5 bg-light">
+            <div class="col-12">
+
+                <div id="tajSlider" class="splide">
+                    <div class="splide__track">
+                        <ul class="splide__list">
+
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/1.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>CELIBRATING OUR BOND</h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/2.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>TAJ HOLYDAYS-YEARLY BIRD OFFER </h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/3.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>SUITE SURPRISES-MEMBER ONLY</h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/4.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>STAY BIT LONGER</h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <!-- gallery end -->
+
+        <!-- Exclusive start -->
+        <div class="row align-items-center py-5 px-5 bg-dark g-0">
+
+            <div class="col-md-6">
+                <div class="explore text-white">
+
+                    <div class="explore-top d-flex align-items-center gap-3">
+                        <span class="line2"></span>
+                        <span class="explore-text-big">EXLUSIVELY</span>
+                    </div>
+
+                    <div class="explore-bottom ms-auto">
+                        FOR YOU
+                    </div>
+
+                </div>
+            </div>
+            <div class="col-md-6">
+                <p class="explore-para ms-0 text-white">
+                    Relaxing beach paradises, thrilling urban getaways, exotic hill
+                    stations and historic homes of royalty are all within reach.
+                </p>
+            </div>
+        </div>
+        <!-- Exclusive end -->
+
+        <!-- slider start -->
+        <div class="row g-0">
+            <div class="col-sm-12">
+                <section class="splide splide2" aria-label="Splide Basic HTML Example">
+                    <div class="splide__track">
+                        <ul class="splide__list">
+                            <li class="splide__slide">
+                                <div class="row bg-img"
+                                    style="background: linear-gradient(rgba(0,0,0,0.7)), url('img/mid3.avif')">
+                                    <div class="col-sm-3 left">
+                                        <h5 class="arrow-text">TIMELESS<br>WEDDINGS</h5>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <img src="img/mid3.avif" width="93%" height="380px" class="ms-4" alt="">
+                                        <div class="text-box p-3">
+                                            <h5 class="text-center">PERFECT STAYCATIONS-SUMMER ESCAPES</h5>
+                                            <P class="text-center" style="font-size: 19px;">Escape into brighter days
+                                                without Stepping out of your city . Enjoy stays designed for comfort and
+                                                the simple joy of bieng away, yet beutifull lose to home.</P>
+                                            <a href="#" class="more">MORE <i class="fa-solid fa-angle-right"></i></a>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-3 right">
+                                        <h5 class="arrow-text">NEW BIGINNINGS</h5>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="splide__slide">
+                                <div class="row bg-img"
+                                    style="background: linear-gradient(rgba(0,0,0,0.7)), url('img/mid2.avif')">
+                                    <div class="col-sm-3 left">
+                                        <h5 class="arrow-text">TIMELESS<br>WEDDINGS</h5>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <img src="img/mid2.avif" width="93%" height="380px" class="ms-4" alt="">
+                                        <div class="text-box p-3">
+                                            <h5 class="text-center">PERFECT STAYCATIONS-SUMMER ESCAPES</h5>
+                                            <P class="text-center" style="font-size: 19px;">Escape into brighter days
+                                                without Stepping out of your city . Enjoy stays designed for comfort and
+                                                the simple joy of bieng away, yet beutifull lose to home.</P>
+                                            <a href="#" class="more">MORE <i class="fa-solid fa-angle-right"></i></a>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-3 right">
+                                        <h5 class="arrow-text">NEW BIGINNINGS</h5>
+                                    </div>
+                                </div>
+                            </li>
+
+
+                            <li class="splide__slide">
+                                <div class="row bg-img"
+                                    style="background: linear-gradient(rgba(0,0,0,0.7)), url('img/mid1.avif')">
+                                    <div class="col-sm-3 left">
+                                        <h5 class="arrow-text">TIMELESS<br>WEDDINGS</h5>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <img src="img/mid1.avif" width="93%" height="380px" class="ms-4" alt="">
+                                        <div class="text-box p-3">
+                                            <h5 class="text-center">PERFECT STAYCATIONS-SUMMER ESCAPES</h5>
+                                            <P class="text-center" style="font-size: 19px;">Escape into brighter days
+                                                without Stepping out of your city . Enjoy stays designed for comfort and
+                                                the simple joy of bieng away, yet beutifull lose to home.</P>
+                                            <a href="#" class="more">MORE <i class="fa-solid fa-angle-right"></i></a>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-3 right">
+                                        <h5 class="arrow-text">NEW BIGINNINGS</h5>
+                                    </div>
+                                </div>
+                            </li>
+
+
+                            <li class="splide__slide">
+                                <div class="row bg-img"
+                                    style="background: linear-gradient(rgba(0,0,0,0.7)), url('img/mid4.avif')">
+                                    <div class="col-sm-3 left">
+                                        <h5 class="arrow-text">TIMELESS<br>WEDDINGS</h5>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <img src="img/mid4.avif" width="93%" height="380px" class="ms-4" alt="">
+                                        <div class="text-box p-3">
+                                            <h5 class="text-center">PERFECT STAYCATIONS-SUMMER ESCAPES</h5>
+                                            <P class="text-center" style="font-size: 19px;">Escape into brighter days
+                                                without Stepping out of your city . Enjoy stays designed for comfort and
+                                                the simple joy of bieng away, yet beutifull lose to home.</P>
+                                            <a href="#" class="more">MORE <i class="fa-solid fa-angle-right"></i></a>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-3 right">
+                                        <h5 class="arrow-text">NEW BIGINNINGS</h5>
+                                    </div>
+                                </div>
+                            </li>
+
+
+                            <li class="splide__slide">
+                                <div class="row bg-img"
+                                    style="background: linear-gradient(rgba(0,0,0,0.7)), url('img/mid5.avif')">
+                                    <div class="col-sm-3 left">
+                                        <h5 class="arrow-text">TIMELESS<br>WEDDINGS</h5>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <img src="img/mid5.avif" width="93%" height="380px" class="ms-4" alt="">
+                                        <div class="text-box p-3">
+                                            <h5 class="text-center">PERFECT STAYCATIONS-SUMMER ESCAPES</h5>
+                                            <P class="text-center" style="font-size: 19px;">Escape into brighter days
+                                                without Stepping out of your city . Enjoy stays designed for comfort and
+                                                the simple joy of bieng away, yet beutifull lose to home.</P>
+                                            <a href="#" class="more">MORE <i class="fa-solid fa-angle-right"></i></a>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-3 right">
+                                        <h5 class="arrow-text">NEW BIGINNINGS</h5>
+                                    </div>
+                                </div>
+                            </li>
+
+
+                            <li class="splide__slide">
+                                <div class="row bg-img"
+                                    style="background: linear-gradient(rgba(0,0,0,0.7)), url('img/mid6.avif')">
+                                    <div class="col-sm-3 left">
+                                        <h5 class="arrow-text">TIMELESS<br>WEDDINGS</h5>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <img src="img/mid6.avif" width="93%" height="380px" class="ms-4" alt="">
+                                        <div class="text-box p-3">
+                                            <h5 class="text-center">PERFECT STAYCATIONS-SUMMER ESCAPES</h5>
+                                            <P class="text-center" style="font-size: 19px;">Escape into brighter days
+                                                without Stepping out of your city . Enjoy stays designed for comfort and
+                                                the simple joy of bieng away, yet beutifull lose to home.</P>
+                                            <a href="#" class="more">MORE <i class="fa-solid fa-angle-right"></i></a>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-3 right">
+                                        <h5 class="arrow-text">NEW BIGINNINGS</h5>
+                                    </div>
+                                </div>
+                            </li>
+
+
+                            <li class="splide__slide">
+                                <div class="row bg-img"
+                                    style="background: linear-gradient(rgba(0,0,0,0.7)), url('img/mid7.avif')">
+                                    <div class="col-sm-3 left">
+                                        <h5 class="arrow-text">TIMELESS<br>WEDDINGS</h5>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <img src="img/mid7.avif" width="93%" height="380px" class="ms-4" alt="">
+                                        <div class="text-box p-3">
+                                            <h5 class="text-center">PERFECT STAYCATIONS-SUMMER ESCAPES</h5>
+                                            <P class="text-center" style="font-size: 19px;">Escape into brighter days
+                                                without Stepping out of your city . Enjoy stays designed for comfort and
+                                                the simple joy of bieng away, yet beutifull lose to home.</P>
+                                            <a href="#" class="more">MORE <i class="fa-solid fa-angle-right"></i></a>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-3 right">
+                                        <h5 class="arrow-text">NEW BIGINNINGS</h5>
+                                    </div>
+                                </div>
+                            </li>
+
+
+                            <li class="splide__slide">
+                                <div class="row bg-img"
+                                    style="background: linear-gradient(rgba(0,0,0,0.7)), url('img/mid8.avif')">
+                                    <div class="col-sm-3 left">
+                                        <h5 class="arrow-text">TIMELESS<br>WEDDINGS</h5>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <img src="img/mid8.avif" width="93%" height="380px" class="ms-4" alt="">
+                                        <div class="text-box p-3">
+                                            <h5 class="text-center">PERFECT STAYCATIONS-SUMMER ESCAPES</h5>
+                                            <P class="text-center" style="font-size: 19px;">Escape into brighter days
+                                                without Stepping out of your city . Enjoy stays designed for comfort and
+                                                the simple joy of bieng away, yet beutifull lose to home.</P>
+                                            <a href="#" class="more">MORE <i class="fa-solid fa-angle-right"></i></a>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-3 right">
+                                        <h5 class="arrow-text">NEW BIGINNINGS</h5>
+                                    </div>
+                                </div>
+                            </li>
+
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </div>
+        <!-- slider end -->
+
+        <!-- explor start -->
+        <div class="row align-items-center py-5 px-5 bg-light g-0">
+
+            <!-- Left Side -->
+            <div class="col-md-6">
+                <div class="explore">
+
+                    <div class="explore-top d-flex align-items-center gap-3">
+                        <span class="line"></span>
+                        <span class="explore-text-big">EXPLORE</span>
+                    </div>
+
+                    <div class="explore-bottom ms-3">
+                        MORE
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Right Side -->
+            <div class="col-md-6">
+                <p class="explore-para">
+                    Relaxing beach paradises, thrilling urban getaways, exotic hill
+                    stations and historic homes of royalty are all within reach.
+                </p>
+            </div>
+
+        </div>
+        <!-- explore end -->
+
+        <!-- gallery 2 start -->
+        <div class="row g-0 py-5 bg-light">
+            <div class="col-12">
+
+                <div id="tajSlider1" class="splide">
+                    <div class="splide__track">
+                        <ul class="splide__list">
+
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/12.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>CELIBRATING OUR BOND</h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/6.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>TAJ HOLYDAYS-YEARLY BIRD OFFER </h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/7.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>SUITE SURPRISES-MEMBER ONLY</h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/8.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>STAY BIT LONGER</h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/9.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>STAY BIT LONGER</h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/10.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>STAY BIT LONGER</h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/11.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>STAY BIT LONGER</h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/5.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>STAY BIT LONGER</h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <!-- gallery 2 end -->
+
+        <!-- our legendary start -->
+        <div class="row align-items-center py-5 px-5 bg-light g-0">
+
+            <!-- Left Side -->
+            <div class="col-md-6">
+                <div class="explore">
+
+                    <div class="explore-top d-flex align-items-center gap-3">
+                        <span class="line"></span>
+                        <span class="explore-text-big">OUR LEGENDARY</span>
+                    </div>
+
+                    <div class="explore-bottom ms-3">
+                        RESTAURENT BRAND
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Right Side -->
+            <div class="col-md-6">
+                <p class="explore-para">
+                    Step into the realm of our culinary legends where a symphony of flavours enchants your taste buds,
+                    ambience embraces you in a tapestry of elegance and the genuine warmth of our service leaves you
+                    feeling truly indulged.
+                </p>
+            </div>
+
+        </div>
+        <!-- our legendary end -->
+
+        <!-- gallery 3 start -->
+        <div class="row g-0 py-5 bg-light">
+            <div class="col-12">
+
+                <div id="tajSlider3" class="splide">
+                    <div class="splide__track">
+                        <ul class="splide__list">
+
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/G1.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>CELIBRATING OUR BOND</h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/G2.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>TAJ HOLYDAYS-YEARLY BIRD OFFER </h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/g3.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>SUITE SURPRISES-MEMBER ONLY</h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/g4.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>STAY BIT LONGER</h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/g5.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>STAY BIT LONGER</h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/g6.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>STAY BIT LONGER</h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/g7.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>STAY BIT LONGER</h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/g9.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>STAY BIT LONGER</h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+
+
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/g10.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>STAY BIT LONGER</h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+
+
+                            <li class="splide__slide">
+                                <div class="card-box">
+                                    <img src="img/g11.avif" alt="">
+                                    <div class="overlay-box">
+                                        <h5>STAY BIT LONGER</h5>
+                                        <a href="#">MORE ></a>
+                                    </div>
+                                </div>
+                            </li>
+
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <!-- gallery 3 end -->
+
+        <!-- Event start -->
+        <div class="row align-items-center py-5 px-5 bg-light g-0">
+
+            <!-- Left Side -->
+            <div class="col-md-6">
+                <div class="explore">
+
+                    <div class="explore-top d-flex align-items-center gap-3">
+                        <span class="line"></span>
+                        <span class="explore-text-big">EVENTS AND</span>
+                    </div>
+
+                    <div class="explore-bottom ms-3">
+                        CONFERENCES
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Right Side -->
+            <div class="col-md-6">
+                <p class="explore-para">
+                    Relaxing beach paradises, thrilling urban getaways, exotic hill
+                    stations and historic homes of royalty are all within reach.
+                </p>
+            </div>
+
+        </div>
+        <!-- Event end -->
+        <!-- GALLERY 4 START -->
+        <div class="row g-4 text-center">
+
+            <div class="col-md-4 d-flex justify-content-center">
+                <div class="position-relative" style="width:80%;">
+                    <img src="img/g4_1.avif" class="img-fluid w-100">
+
+                    <div class="custom-card">
+                        <h5>MEETINGS & <br> CONFERENCES</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 d-flex justify-content-center">
+                <div class="position-relative" style="width:80%;">
+                    <img src="img/g4_2.avif" class="img-fluid w-100">
+
+                    <div class="custom-card">
+                        <h5>EVENTS</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 d-flex justify-content-center">
+                <div class="position-relative" style="width:80%;">
+                    <img src="img/g4_3.avif" class="img-fluid w-100">
+
+                    <div class="custom-card">
+                        <h5>TIMELESS WEDDINGS</h5>
+                    </div>
+                </div>
+            </div>
+            <!-- Gallery 4 end -->
+
+        </div>
+        <!-- GALLERY 4 END -->
+
+        <!-- jwellery start -->
+        <div class="row align-items-center py-5 mt-5 px-5 bg-light g-0">
+
+            <!-- Left Side -->
+            <div class="col-md-6">
+                <div class="explore">
+
+                    <div class="explore-top d-flex align-items-center gap-3">
+                        <span class="line"></span>
+                        <span class="explore-text-big">JWELLENESS</span>
+                    </div>
+
+                    <div class="explore-bottom ms-3">
+                        CIRCLE
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Right Side -->
+            <div class="col-md-6">
+                <p class="explore-para">
+                    Relaxing beach paradises, thrilling urban getaways, exotic hill
+                    stations and historic homes of royalty are all within reach.
+                </p>
+            </div>
+
+        </div>
+        <!-- jwellery end -->
+
+        <!-- big image start -->
+        <div class="row p-0">
+            <div class="col-sm-12 p-0">
+                <img src="img/lg img.avif" class="img-fluid w-100" alt="">
+            </div>
+        </div>
+        <!-- big image end -->
+
+        <!-- footer start -->
+        <div class="row" style="background-color: #0B0B0B;">
+            <div class="col-sm-1"></div>
+            <div class="col-sm-10">
+                <div class="row mt-5">
+                    <div class="col-sm-2">
+                        <img src="img/lastlogo.png" height="35px" alt="">
+                    </div>
+                </div>
+                <div class="row mt-5">
+                    <div class="col-sm-3">
+                        <h6 style="color:  #ccc;">SUBSCRIBE FOR LATEST UPDATES</h6>
+                        <input type="email" class="form-control custom-input" placeholder="Enter Your Email Address">
+                        <br>
+                        <p style="color: #ccc;">FOR BOOKINGS CONTACT <br> <span
+                                style="color: white;">1-800-111-825</span></p> <br>
+                        <p style="color: #ccc;">CUSTOMER SUPPORT <br> <span
+                                style="color: white;">contacttaj@tajhotels.com</span></p>
+                    </div>
+                    <div class="col-sm-2">
+                        <button class="btn-subscribe mt-4">SUBSCRIBE</button> <br> <br><br>
+                        <a href="mailto:palg47064@gmail.com"
+                            style="text-decoration: none;color: #ccc;">reservations@ihcltata.com</a> <br> <br>
+                        <a href="mailto:palg4764@gmail.com"
+                            style="text-decoration: none; color: #ccc;">website.feedback@tajhotels.com</a>
+                    </div>
+                    <div class="col-sm-2 ms-5">
+                        <h6 style="color: #A0A0A0;">QUICK LINKS</h6>
+                        <p style="color: #ccc;"> <a href="" class="p">Hotels <br>About Taj <br>Dining <br>Holidays
+                                <br>Wellness <br>Offers <br>Timeless Weddings <br>Gifting</a></p>
+                    </div>
+                    <div class="col-sm-1 mt-3">
+                        <p style="color: #ccc;"> <a href="" class="p">About Taj <br>Dining <br>Holidays <br>Wellness
+                                <br>Offers <br>Timeless Weddings <br>Gifting</a></p>
+                    </div>
+                    <div class="col-sm-2 mx-auto">
+                        <h6 style="color: #A0A0A0;">CONNECT WITH US</h6> <br>
+                        <i class="fa-brands fa-facebook icon"></i>
+                        <i class="fa-brands fa-x-twitter icon"></i>
+                        <i class="fa-brands fa-instagram icon"></i>
+                        <i class="fa-brands fa-youtube icon"></i>
+                        <i class="fa-brands fa-linkedin icon"></i>
+                    </div>
+                </div>
+                <hr style="color: white;">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div class="accordion accordion-flush" id="accordionFlushExample">
+                            <div class="accordion-item bg-dark">
+                                <h2 class="accordion-header" data-bs-theme="dark">
+                                    <button class="accordion-button collapsed bg-dark text-light" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#flush-collapseOne"
+                                        aria-expanded="false" aria-controls="flush-collapseOne">
+                                        DESTINATION
+                                    </button>
+                                </h2>
+                                <div id="flush-collapseOne" class="accordion-collapse collapse"
+                                    data-bs-parent="#accordionFlushExample">
+                                    <div class="accordion-body text-light">
+                                        <div class="row">
+                                            <div class="col-sm-3"><a href="#"
+                                                    class="text-decoration-none text-white text-center">5-Star Hotels in
+                                                    Agra<br>
+                                                    5-Star Hotels in Agra<br>5-Star Hotels in Agra<br>5-Star Hotels in
+                                                    Agra<br>5-Star Hotels in Agra<br>5-Star Hotels in Agra<br>5-Star
+                                                    Hotels in Agra<br>5-Star Hotels in Agra<br>5-Star Hotels in
+                                                    Agra<br>5-Star Hotels in Agra<br>5-Star Hotels in Agra<br>5-Star
+                                                    Hotels in Agra<br>5-Star Hotels in Agra<br></a></div>
+                                            <div class="col-sm-3"><a href="#"
+                                                    class="text-decoration-none text-white text-center">5-Star Hotels in
+                                                    Agra<br>
+                                                    5-Star Hotels in Agra<br>5-Star Hotels in Agra<br>5-Star Hotels in
+                                                    Agra<br>5-Star Hotels in Agra<br>5-Star Hotels in Agra<br>5-Star
+                                                    Hotels in Agra<br>5-Star Hotels in Agra<br>5-Star Hotels in
+                                                    Agra<br>5-Star Hotels in Agra<br>5-Star Hotels in Agra<br>5-Star
+                                                    Hotels in Agra<br>5-Star Hotels in Agra<br></a></div>
+                                            <div class="col-sm-3"><a href="#"
+                                                    class="text-decoration-none text-white text-center">5-Star Hotels in
+                                                    Agra<br>
+                                                    5-Star Hotels in Agra<br>5-Star Hotels in Agra<br>5-Star Hotels in
+                                                    Agra<br>5-Star Hotels in Agra<br>5-Star Hotels in Agra<br>5-Star
+                                                    Hotels in Agra<br>5-Star Hotels in Agra<br>5-Star Hotels in
+                                                    Agra<br>5-Star Hotels in Agra<br>5-Star Hotels in Agra<br>5-Star
+                                                    Hotels in Agra<br>5-Star Hotels in Agra<br></a>
+                                            </div>
+                                            <div class="col-sm-3"><a href="#"
+                                                    class="text-decoration-none text-white text-center">5-Star Hotels in
+                                                    Agra<br>
+                                                    5-Star Hotels in Agra<br>5-Star Hotels in Agra<br>5-Star Hotels in
+                                                    Agra<br>5-Star Hotels in Agra<br>5-Star Hotels in Agra<br>5-Star
+                                                    Hotels in Agra<br>5-Star Hotels in Agra<br>5-Star Hotels in
+                                                    Agra<br>5-Star Hotels in Agra<br>5-Star Hotels in Agra<br>5-Star
+                                                    Hotels in Agra<br>5-Star Hotels in Agra<br></a>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <hr style="color: white;">
+                    <h5 style="color: white;">OUR BRANDS</h5>
+                    <div class="row">
+                        <div class="col-sm-12">
+                            <a href="#"><img src="img/taj-logo-mob-header.svg" class="ps-1" height="45px" alt=""></a>
+                            <a href="#"><img src="img/l1.svg" class="ps-1" alt=""></a>
+                            <a href="#"><img src="img/l2.svg" class="ps-1" height="60px" alt=""></a>
+                            <a href="#"><img src="img/l3.svg" class="ps-1" height="50px" alt=""></a>
+                            <a href="#"><img src="img/l4.svg" class="ps-1" alt=""></a>
+                            <a href="#"><img src="img/l5.svg" class="ps-1" alt=""></a>
+                            <a href="#"><img src="img/l6.svg" class="ps-1" alt=""></a>
+                            <a href="#"><img src="img/l7.svg" class="ps-1" alt=""></a>
+                            <a href="#"><img src="img/l8.svg" class="ps-1" alt=""></a>
+                            <a href="#"><img src="img/l9.svg" class="ps-1" alt=""></a>
+                            <a href="#"><img src="img/l10.svg" class="ps-1" alt=""></a>
+                        </div>
+                    </div>
+                    <hr style="color: white;">
+                    <div class="row mt-4">
+                        <div class="col-sm-6">
+                            <p style="color: #ccc;">© 2026 The Indian Hotels Company Limited. All Rights Reserved.</p>
+                        </div>
+                        <div class="col-sm-6 text-center">
+                            <p style="color: #ccc;"> <a href="" class="p">Corporate &nbsp;&nbsp; | &nbsp;&nbsp;
+                                    Pressroom &nbsp;&nbsp;|&nbsp;&nbsp; Work With Us &nbsp;&nbsp;|&nbsp;&nbsp; Terms of
+                                    Service &nbsp;&nbsp;|&nbsp;&nbsp; Best Rate Guarantee FAQ</a></p>
+                            <p style="color: #ccc;"><a href="" class="p">Accessibility
+                                    &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; Investor Relations &nbsp;|&nbsp; Partners
+                                    &nbsp;&nbsp;|&nbsp;&nbsp; Privacy Policy &nbsp;&nbsp;|&nbsp;&nbsp; Cookies
+                                    Policy</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-1"></div>
+            </div>
+
+            <!-- footer end -->
+
+            <script src="js/bootstrap.bundle.js"></script>
+            <script src="js/splide.min.js"></script>
+            <script>
+                new Splide('#tajSlider', {
+                    type: 'loop',
+                    perPage: 3,
+                    perMove: 1,
+                    gap: '20px',
+                    autoplay: true,
+                    speed: 1500,
+                    interval: 3000,
+                    breakpoints: {
+                        992: {
+                            perPage: 2
+                        },
+                        576: {
+                            perPage: 1
+                        }
+                    }
+                }).mount();
+                new Splide('#tajSlider1', {
+                    type: 'loop',
+                    perPage: 3,
+                    perMove: 1,
+                    gap: '20px',
+                    autoplay: true,
+                    speed: 1500,
+                    interval: 3000,
+                    breakpoints: {
+                        992: {
+                            perPage: 2
+                        },
+                        576: {
+                            perPage: 1
+                        }
+                    }
+                }).mount();
+
+                new Splide('#tajSlider3', {
+                    type: 'loop',
+
+                    perPage: 2,
+                    perMove: 1,
+
+                    gap: '30px',
+                    padding: {
+                        left: '15%',
+                        right: '15%'
+                    },
+
+                    autoplay: true,
+                    speed: 1500,
+                    interval: 3000,
+                    pagination: false,
+
+                    breakpoints: {
+                        992: {
+                            perPage: 1,
+                            padding: '10%'
+                        },
+                        576: {
+                            perPage: 1,
+                            padding: '5%'
+                        }
+                    }
+                }).mount();
+
+                var splide = new Splide('.splide2',
+                    { type: 'loop', }
+                );
+
+                splide.mount();
+
+
+            </script>
+</body>
+
+</html>
